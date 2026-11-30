@@ -4,7 +4,7 @@ A day-by-day record of my Artificial Intelligence and Machine Learning training,
 
 | | |
 |---|---|
-| **Name** | [Your Name] |
+| **Name** | Manveer Singh |
 | **College** | Guru Nanak Dev Engineering College, Ludhiana |
 | **Course** | B.Tech Computer Science and Engineering |
 | **Training** | Artificial Intelligence and Machine Learning |
