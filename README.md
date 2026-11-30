@@ -10,7 +10,7 @@ A day-by-day record of my Artificial Intelligence and Machine Learning training,
 | **Training** | Artificial Intelligence and Machine Learning |
 | **Organization** | Novem Controls, Mohali |
 | **Duration** | 24/06/2026 to 06/08/2026 (32 training days) |
-| **Mentor** | Prof.Priyanka Arora |
+| **Mentor** | DR.Priyanka Arora |
 | **Final project** | Student Marks Prediction |
 | **Live demo** | https://student-marks-prediction-d99y.onrender.com |
 
